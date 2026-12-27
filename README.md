@@ -45,7 +45,7 @@ Rows are actual labels and columns are predicted labels.
 
 The model correctly classified 108 of 114 test records. It identified 41 of 42 malignant records, missed one malignant record and incorrectly classified five benign records as malignant.
 
-![Confusion matrix](outputs/confusion_matrix.png)
+![Confusion matrix](confusion_matrix.png)
 
 ### Classification report
 
@@ -57,7 +57,7 @@ The model correctly classified 108 of 114 test records. It identified 41 of 42 m
 | Weighted average | 0.9507 | 0.9474 | 0.9478 | 114 |
 
 ### Training performance
-![Training and validation accuracy](outputs/training_accuracy.png)
+![Training and validation accuracy](training_accuracy.png)
 
 The learning curves improve over the 30 epochs. Final validation accuracy is close to training accuracy, although accuracy on the independent test set is lower. Therefore the high training accuracy should not be interpreted as proof of reliable generalization. The test examples come from one small dataset and one train/test split.
 
