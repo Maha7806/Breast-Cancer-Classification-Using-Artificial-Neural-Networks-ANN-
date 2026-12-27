@@ -1,0 +1,24 @@
+Training partition: 455 records
+Test partition: 114 records
+Final training accuracy: 99.1758%
+Final validation accuracy: 98.9011%
+Test loss: 0.095816
+Test accuracy (Keras): 94.7368%
+Accuracy (sklearn): 94.7368%
+Malignant precision: 89.1304%
+Malignant recall: 97.6190%
+Malignant F1-score: 93.1818%
+
+Confusion matrix (rows=actual, columns=predicted; malignant, benign):
+[[41  1]
+ [ 5 67]]
+
+Classification report:
+              precision    recall  f1-score   support
+
+   malignant     0.8913    0.9762    0.9318        42
+      benign     0.9853    0.9306    0.9571        72
+
+    accuracy                         0.9474       114
+   macro avg     0.9383    0.9534    0.9445       114
+weighted avg     0.9507    0.9474    0.9478       114
